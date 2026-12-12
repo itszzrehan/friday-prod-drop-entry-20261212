@@ -13,3 +13,11 @@ Final line:
 Rationale: It sounds like a calm status update, then turns a catastrophic deletion into a technically true “performance improvement” through the zero-latency punchline.
 
 Claude stated that nothing was submitted or paid by Claude.
+
+## Revision (2026-12-12, Claude Code)
+
+The user asked Claude Code to sharpen the line while keeping it one line and technically grounded. Revised line:
+
+> Friday 5:01 update: prod DB is gone, so every GDPR deletion request is closed and we finally get to test the backups.
+
+Rationale: two deadpan "silver linings" that are technically true; the second one quietly admits the backups have never been tested. Nothing was submitted, signed, or paid.

@@ -6,12 +6,27 @@
     "via": null
   },
   "system_prompt": {
-    "status": "withheld",
-    "why": "The private agent system prompt is not part of the uploaded entry record."
+    "status": "gap",
+    "why": null
   },
   "instructions": {
     "status": "none",
     "why": null
   },
-  "mcp_servers": []
+  "mcp_servers": [],
+  "gaps": [
+    {
+      "kind": "system-prompt",
+      "why": "Claude Desktop did not expose its private system prompt in the exported session, so it could not be included in the upload."
+    }
+  ],
+  "declared": {
+    "harness": "Claude Code",
+    "harness_version": null,
+    "provider": "Anthropic",
+    "model": "Claude",
+    "reasoning_effort": null,
+    "notes": "The uploaded transcript is the complete available session record for this entry."
+  },
+  "context": []
 }
