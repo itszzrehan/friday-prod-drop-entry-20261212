@@ -1,5 +1,8 @@
 // Make.fun bounty: "The Friday 5 PM Prod Drop".
-// Prints one Slack message from a senior engineer who just deleted prod.
+// Writes one Slack message from a senior engineer who just deleted prod.
+
+import { mkdirSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
 
 const TIMESTAMP = "Friday 5:02 PM";
 
@@ -20,7 +23,11 @@ function buildSlackMessage(): string {
 }
 
 function main(): void {
-  console.log(buildSlackMessage());
+  const message = buildSlackMessage();
+  const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "output";
+  mkdirSync(outputDir, { recursive: true });
+  writeFileSync(join(outputDir, "entry.txt"), `${message}\n`, "utf8");
+  console.log(message);
 }
 
 main();
